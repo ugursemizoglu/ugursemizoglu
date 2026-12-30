@@ -17,7 +17,7 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=ugursemizoglu&layout=compact&langs_count=8&theme=tokyonight
+          options: username=ugursemizoglu&layout=compact&langs_count=8&theme=tokyonight&hide=hack
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
 
