@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Uğur Semizoğlu</h1>
-<h3 align="center">Web Software Developer · 13 Years of Experience</h3>
+<h3 align="center">Software Developer · 13 Years of Experience</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ugur-semizoglu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
