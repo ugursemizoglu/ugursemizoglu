@@ -14,13 +14,12 @@
 ## 🇬🇧 About Me
 
 - 🚀 Building web applications for **13 years**
-- 🔭 Currently working on an **HR application** (private)
-- 🌱 Learning **React, React Native and Next.js**
+- 🔭 Currently working on an **HR application**
 - 💬 Ask me about **PHP, CodeIgniter, Laravel, MySQL, Django, Flask**
 
 ## 🎮 Game Development
 
-- **Don't Wake The Cargo**: a game I developed in C# for Steam (source code is private)
+- **Don't Wake The Cargo**: a game I developed in C# for Steam 
 
 ## 🛠️ Tech Stack
 
@@ -49,12 +48,11 @@
 ## 🇹🇷 Hakkımda
 
 - 🚀 **13 yıldır** web uygulamaları geliştiriyorum
-- 🔭 Şu an bir **İK uygulaması** üzerinde çalışıyorum (gizli proje)
-- 🌱 **React, React Native ve Next.js** öğreniyorum
+- 🔭 Şu an bir **İK uygulaması** üzerinde çalışıyorum 
 - 💬 **PHP, CodeIgniter, Laravel, MySQL, Django, Flask** hakkında bana soru sorabilirsin
 
 ## 🎮 Oyun Geliştirme
 
-- **Don't Wake The Cargo**: C# ile Steam için geliştirdiğim oyun (kaynak kodu gizli)
+- **Don't Wake The Cargo**: C# ile Steam için geliştirdiğim oyun
 
 📫 **Bana ulaş:** ugursemizoglu92@gmail.com
